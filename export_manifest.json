@@ -1,0 +1,275 @@
+{
+  "description": "Fictional synthetic sample data; not an official release or real leak.",
+  "system": "Meridian Sample Data Platform",
+  "export_date": "2026-01-01",
+  "tables": [
+    {
+      "file": "commerce_product_categories.csv",
+      "records": 1500
+    },
+    {
+      "file": "commerce_product_inventory.csv",
+      "records": 1500
+    },
+    {
+      "file": "commerce_product_reviews.csv",
+      "records": 1500
+    },
+    {
+      "file": "commerce_products.csv",
+      "records": 1500
+    },
+    {
+      "file": "crm_customer_accounts.csv",
+      "records": 1500
+    },
+    {
+      "file": "crm_customer_activity.csv",
+      "records": 1500
+    },
+    {
+      "file": "crm_customer_addresses.csv",
+      "records": 1500
+    },
+    {
+      "file": "crm_customer_contacts.csv",
+      "records": 1500
+    },
+    {
+      "file": "crm_customer_preferences.csv",
+      "records": 1500
+    },
+    {
+      "file": "crm_customer_profiles.csv",
+      "records": 1500
+    },
+    {
+      "file": "crm_customer_segments.csv",
+      "records": 1500
+    },
+    {
+      "file": "crm_customers.csv",
+      "records": 1500
+    },
+    {
+      "file": "crm_departments.csv",
+      "records": 1500
+    },
+    {
+      "file": "crm_employee_contacts.csv",
+      "records": 1500
+    },
+    {
+      "file": "crm_employee_departments.csv",
+      "records": 1500
+    },
+    {
+      "file": "crm_employee_profiles.csv",
+      "records": 1500
+    },
+    {
+      "file": "crm_employees.csv",
+      "records": 1500
+    },
+    {
+      "file": "crm_organization_contacts.csv",
+      "records": 1500
+    },
+    {
+      "file": "crm_organization_members.csv",
+      "records": 1500
+    },
+    {
+      "file": "crm_organization_settings.csv",
+      "records": 1500
+    },
+    {
+      "file": "crm_organizations.csv",
+      "records": 1500
+    },
+    {
+      "file": "crm_team_members.csv",
+      "records": 1500
+    },
+    {
+      "file": "crm_teams.csv",
+      "records": 1500
+    },
+    {
+      "file": "finance_invoice_items.csv",
+      "records": 1500
+    },
+    {
+      "file": "finance_invoices.csv",
+      "records": 1500
+    },
+    {
+      "file": "finance_order_history.csv",
+      "records": 1500
+    },
+    {
+      "file": "finance_order_items.csv",
+      "records": 1500
+    },
+    {
+      "file": "finance_order_status.csv",
+      "records": 1500
+    },
+    {
+      "file": "finance_orders.csv",
+      "records": 1501
+    },
+    {
+      "file": "finance_payment_events.csv",
+      "records": 1500
+    },
+    {
+      "file": "finance_payment_methods.csv",
+      "records": 1500
+    },
+    {
+      "file": "finance_payments.csv",
+      "records": 1500
+    },
+    {
+      "file": "finance_subscription_events.csv",
+      "records": 1500
+    },
+    {
+      "file": "finance_subscription_plans.csv",
+      "records": 1500
+    },
+    {
+      "file": "finance_subscriptions.csv",
+      "records": 1500
+    },
+    {
+      "file": "finance_transaction_details.csv",
+      "records": 1500
+    },
+    {
+      "file": "finance_transactions.csv",
+      "records": 1500
+    },
+    {
+      "file": "identity_account_events.csv",
+      "records": 1500
+    },
+    {
+      "file": "identity_account_metadata.csv",
+      "records": 1500
+    },
+    {
+      "file": "identity_account_profiles.csv",
+      "records": 1500
+    },
+    {
+      "file": "identity_account_settings.csv",
+      "records": 1500
+    },
+    {
+      "file": "identity_account_status.csv",
+      "records": 1500
+    },
+    {
+      "file": "identity_accounts.csv",
+      "records": 1500
+    },
+    {
+      "file": "identity_permissions.csv",
+      "records": 1500
+    },
+    {
+      "file": "identity_role_permissions.csv",
+      "records": 1500
+    },
+    {
+      "file": "identity_roles.csv",
+      "records": 1500
+    },
+    {
+      "file": "identity_user_activity.csv",
+      "records": 1500
+    },
+    {
+      "file": "identity_user_addresses.csv",
+      "records": 1500
+    },
+    {
+      "file": "identity_user_contacts.csv",
+      "records": 1500
+    },
+    {
+      "file": "identity_user_devices.csv",
+      "records": 1500
+    },
+    {
+      "file": "identity_user_permissions.csv",
+      "records": 1500
+    },
+    {
+      "file": "identity_user_preferences.csv",
+      "records": 1500
+    },
+    {
+      "file": "identity_user_profiles.csv",
+      "records": 1500
+    },
+    {
+      "file": "identity_user_sessions.csv",
+      "records": 1500
+    },
+    {
+      "file": "identity_user_settings.csv",
+      "records": 1500
+    },
+    {
+      "file": "identity_users.csv",
+      "records": 1501
+    },
+    {
+      "file": "operations_application_logs.csv",
+      "records": 1500
+    },
+    {
+      "file": "operations_data_exports.csv",
+      "records": 1500
+    },
+    {
+      "file": "operations_integration_settings.csv",
+      "records": 1500
+    },
+    {
+      "file": "operations_notification_settings.csv",
+      "records": 1500
+    },
+    {
+      "file": "operations_notifications.csv",
+      "records": 1500
+    },
+    {
+      "file": "operations_support_tickets.csv",
+      "records": 1500
+    },
+    {
+      "file": "operations_system_metadata.csv",
+      "records": 1501
+    },
+    {
+      "file": "operations_ticket_comments.csv",
+      "records": 1500
+    },
+    {
+      "file": "security_access_logs.csv",
+      "records": 1500
+    },
+    {
+      "file": "security_api_clients.csv",
+      "records": 1500
+    },
+    {
+      "file": "security_audit_logs.csv",
+      "records": 1500
+    }
+  ]
+}
